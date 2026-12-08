@@ -1,0 +1,8 @@
+<!-- Versi monokrom untuk ikon bertema (Android 13+): sistem mewarnai ulang, gradasi lapis dijaga lewat alpha. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <path android:pathData="M34,40h40" android:strokeColor="#FFFFFF" android:strokeWidth="4.5" android:strokeLineCap="round" />
+    <path android:pathData="M34,50h32" android:strokeColor="#FFFFFF" android:strokeAlpha="0.8" android:strokeWidth="4.5" android:strokeLineCap="round" />
+    <path android:pathData="M34,60h24" android:strokeColor="#FFFFFF" android:strokeAlpha="0.6" android:strokeWidth="4.5" android:strokeLineCap="round" />
+    <path android:pathData="M34,70h16" android:strokeColor="#FFFFFF" android:strokeAlpha="0.4" android:strokeWidth="4.5" android:strokeLineCap="round" />
+</vector>

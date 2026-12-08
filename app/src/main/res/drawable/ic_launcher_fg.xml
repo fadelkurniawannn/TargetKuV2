@@ -1,0 +1,8 @@
+<!-- Logo "Empat lapis": Tahun (emas), Bulan, Minggu, Hari. Kanvas 108dp, area aman 66dp di tengah. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <path android:pathData="M34,40h40" android:strokeColor="#D4B483" android:strokeWidth="4.5" android:strokeLineCap="round" />
+    <path android:pathData="M34,50h32" android:strokeColor="#EDEDED" android:strokeWidth="4.5" android:strokeLineCap="round" />
+    <path android:pathData="M34,60h24" android:strokeColor="#EDEDED" android:strokeAlpha="0.6" android:strokeWidth="4.5" android:strokeLineCap="round" />
+    <path android:pathData="M34,70h16" android:strokeColor="#EDEDED" android:strokeAlpha="0.35" android:strokeWidth="4.5" android:strokeLineCap="round" />
+</vector>
